@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+    width: 70vw;
+    min-height: 60vh;
+    background-color: antiquewhite;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.left{
+    width: 50%;
+    min-height: 300px;
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.right{
+    width: 50%;
+    min-height: 300px;
+    background-color: rgb(127, 136, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+button{
+    padding: 20px;
+    font-size: 20px;
+    display: block;
+    margin: 20px;
+}
+.dragging{
+    cursor: grabbing;
+    opacity: .5;
+}
+/*  here i will start the styling of the second container */
+.container{
+    width: 100vw;
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+    & button{
+        width: 20rem;
+    }
+}
